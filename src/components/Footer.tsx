@@ -34,7 +34,7 @@ const footerCompany = [
 const Footer = () => {
   const pathname = usePathname();
 
-  if (pathname?.startsWith("/chali")) {
+  if (pathname?.startsWith("/chali") || pathname?.startsWith("/pranayam")) {
     return null;
   }
 

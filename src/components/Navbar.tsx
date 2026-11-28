@@ -31,7 +31,7 @@ const Navbar = () => {
     setIsOpen(false);
   }, [pathname]);
 
-  if (pathname?.startsWith("/chali")) {
+  if (pathname?.startsWith("/chali") || pathname?.startsWith("/pranayam")) {
     return null;
   }
 

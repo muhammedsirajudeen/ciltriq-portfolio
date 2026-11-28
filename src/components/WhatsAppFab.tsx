@@ -11,7 +11,7 @@ const WhatsappIcon = ({ size = 28, className = "" }: { size?: number, className?
 const WhatsAppFab = () => {
   const pathname = usePathname();
 
-  if (pathname?.startsWith("/chali")) {
+  if (pathname?.startsWith("/chali") || pathname?.startsWith("/pranayam")) {
     return null;
   }
 
